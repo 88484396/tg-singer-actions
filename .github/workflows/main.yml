@@ -4,7 +4,7 @@ on:
   schedule:
     # GitHub cron uses UTC. 02:30 UTC is 10:30 in Asia/Shanghai.
     # Edit only this line to change the automatic run time.
-    - cron: "30 2 * * *"
+    - cron: "15 23 * * *"
   workflow_dispatch:
 
 permissions:
